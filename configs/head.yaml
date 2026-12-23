@@ -1,0 +1,42 @@
+architecture: mlp
+classifier_layers:
+- 512
+- 256
+- 2
+l2d_layers:
+- 512
+- 256
+- 3
+activation: relu
+dropout: 0.2
+class_weight: null
+optimizer: adam
+lr: 0.001
+weight_decay: 0.0001
+batch_size: 64
+max_epochs: 200
+patience: 20
+seeds:
+- 0
+- 1
+- 2
+epoch_selection:
+  classifier: val accuracy
+  l2d: val team accuracy
+metrics:
+  primary: accuracy
+  secondary:
+  - balanced accuracy
+  - SSA recall
+scaler:
+  type: StandardScaler
+  fit_on: train
+  path: configs/scaler.joblib
+classifier_val_mean_over_seeds:
+  acc: 0.8605
+  bal_acc: 0.8227
+  ssa_recall: 0.7328
+classifier_best_epochs:
+- 5
+- 12
+- 14
