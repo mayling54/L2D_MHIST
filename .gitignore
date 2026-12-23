@@ -15,3 +15,7 @@ checkpoints/
 *.pt
 *.pth
 
+embeddings/
+data/
+*.npz
+.ipynb_checkpoints/
