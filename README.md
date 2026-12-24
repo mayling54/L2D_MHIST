@@ -1,6 +1,6 @@
 # Learning to Defer to Pathologists under Stain Shift (MHIST)
 
-### Final project for Human-in-the-Loop Machine Learning.
+### Final project for Human-in-the-Loop Machine Learning
 
 - MHIST data was requested from https://bmirds.github.io/MHIST/
 - `notebook/` includes data exploration, resnet embedding extraction, stain shift, training and evalutating results
